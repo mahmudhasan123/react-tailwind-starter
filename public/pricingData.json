@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Basic Access",
+        "pricePerMonth": 29,
+        "info": "Ideal for individuals starting their fitness journey with essential access.",
+        "id": 1,
+        "features": [
+            "Full access to gym equipment (weights & cardio)",
+            "Locker rooms & showers",
+            "Free Wi-Fi",
+            "1 complimentary fitness consultation",
+            "Access during staffed hours only",
+            "Standard support via email"
+        ]
+    },
+    {
+        "name": "All-In Access",
+        "pricePerMonth": 49,
+        "info": "Perfect for consistent gym-goers who want added value with group classes and training support.",
+        "id": 2,
+        "popular": true,
+        "features": [
+            "Everything in Basic Access",
+            "Unlimited group fitness classes (HIIT, yoga, spin, etc.)",
+            "2 guest passes per month",
+            "1 personal training session per month",
+            "10% off on in-gym supplements and gear",
+            "Extended access hours (5 AM – 11 PM)",
+            "Mobile app with workout tracking & class booking",
+            "Nutritional guidance e-book"
+        ]
+    },
+    {
+        "name": "Elite Access",
+        "pricePerMonth": 79,
+        "info": "Designed for fitness enthusiasts seeking premium perks and personal attention.",
+        "id": 3,
+        "features": [
+            "Everything in All-In Access",
+            "4 personal training sessions per month",
+            "Unlimited guest access",
+            "Access to sauna, recovery lounge, and massage chairs",
+            "Priority booking for classes",
+            "Free branded gym gear (towel, bottle)",
+            "24/7 gym access",
+            "Dedicated fitness advisor",
+            "Monthly body composition analysis"
+        ]
+    }
+]

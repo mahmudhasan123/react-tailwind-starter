@@ -1,0 +1,92 @@
+[
+    {
+        "student_id": 1,
+        "name": "Alice",
+        "marks": {
+            "physics": 85,
+            "chemistry": 78,
+            "math": 92
+        }
+    },
+    {
+        "student_id": 2,
+        "name": "Bob",
+        "marks": {
+            "physics": 72,
+            "chemistry": 69,
+            "math": 75
+        }
+    },
+    {
+        "student_id": 3,
+        "name": "Charlie",
+        "marks": {
+            "physics": 90,
+            "chemistry": 88,
+            "math": 91
+        }
+    },
+    {
+        "student_id": 4,
+        "name": "David",
+        "marks": {
+            "physics": 65,
+            "chemistry": 70,
+            "math": 60
+        }
+    },
+    {
+        "student_id": 5,
+        "name": "Eva",
+        "marks": {
+            "physics": 95,
+            "chemistry": 93,
+            "math": 97
+        }
+    },
+    {
+        "student_id": 6,
+        "name": "Frank",
+        "marks": {
+            "physics": 78,
+            "chemistry": 80,
+            "math": 85
+        }
+    },
+    {
+        "student_id": 7,
+        "name": "Grace",
+        "marks": {
+            "physics": 88,
+            "chemistry": 84,
+            "math": 79
+        }
+    },
+    {
+        "student_id": 8,
+        "name": "Hannah",
+        "marks": {
+            "physics": 92,
+            "chemistry": 89,
+            "math": 94
+        }
+    },
+    {
+        "student_id": 9,
+        "name": "Ian",
+        "marks": {
+            "physics": 60,
+            "chemistry": 65,
+            "math": 58
+        }
+    },
+    {
+        "student_id": 10,
+        "name": "Jack",
+        "marks": {
+            "physics": 86,
+            "chemistry": 81,
+            "math": 67
+        }
+    }
+]
